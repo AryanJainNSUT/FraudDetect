@@ -1,0 +1,37 @@
+{
+  "Logistic Regression": {
+    "precision": 0.1248,
+    "recall": 0.3577,
+    "f1": 0.1851,
+    "roc_auc": 0.6425,
+    "pr_auc": 0.3248
+  },
+  "Decision Tree": {
+    "precision": 0.5589,
+    "recall": 0.2988,
+    "f1": 0.3894,
+    "roc_auc": 0.6394,
+    "pr_auc": 0.3029
+  },
+  "Random Forest": {
+    "precision": 0.5017,
+    "recall": 0.2947,
+    "f1": 0.3713,
+    "roc_auc": 0.6474,
+    "pr_auc": 0.3297
+  },
+  "XGBoost": {
+    "precision": 0.2634,
+    "recall": 0.3293,
+    "f1": 0.2927,
+    "roc_auc": 0.6432,
+    "pr_auc": 0.3393
+  },
+  "XGBoost (Tuned)": {
+    "precision": 0.3177,
+    "recall": 0.3171,
+    "f1": 0.3174,
+    "roc_auc": 0.648,
+    "pr_auc": 0.3396
+  }
+}

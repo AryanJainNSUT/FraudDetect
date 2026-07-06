@@ -1,0 +1,13 @@
+{
+  "name": "credit-card-fraud-detector",
+  "version": "1.0.0",
+  "description": "Credit Card Fraud Detection Web Application using ML and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
